@@ -1,22 +1,31 @@
-# CAS Curator v2.0.0
+# CAS Curator v2.0.1
 
 A faster, more comprehensive and intuitive custom content management tool for **The Sims 3**, designed to make everyday CC management easier, especially for large collections.
 
 ## Download
 
-Visit the [official GitHub releases](https://github.com/Taemaly/CAS-Curator/releases) for downloads and release notes.
+**Latest stable release: [v2.0.1](https://github.com/Taemaly/CAS-Curator/releases/tag/v2.0.1).** Visit the [official GitHub releases](https://github.com/Taemaly/CAS-Curator/releases) for downloads and release notes.
 
 | File | Purpose |
 | --- | --- |
-| `CAS_Curator_v2.0.0_Setup.exe` | Recommended Windows 64-bit installer |
-| `CAS_Curator_v2.0.0_APP.zip` | Portable Windows application; extract the entire folder before running |
-| `CAS_Curator_v2.0.0_SOURCE.zip` | Complete matching application and installer source and build files |
-| `CAS_Curator_v2.0.0_THIRD_PARTY_SOURCE.zip` | Corresponding third-party source files |
-| `RELEASE_SHA256_v2.0.0.txt` | Release file integrity checksums |
+| [`CAS_Curator_v2.0.1_Setup.exe`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/CAS_Curator_v2.0.1_Setup.exe) | Recommended Windows 64-bit installer |
+| [`CAS_Curator_v2.0.1_APP.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/CAS_Curator_v2.0.1_APP.zip) | Portable Windows application; extract the entire folder before running |
+| [`CAS_Curator_v2.0.1_SOURCE.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/CAS_Curator_v2.0.1_SOURCE.zip) | Complete matching application and installer source and build files |
+| [`CAS_Curator_v2.0.1_THIRD_PARTY_SOURCE.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/CAS_Curator_v2.0.1_THIRD_PARTY_SOURCE.zip) | Corresponding third-party source files |
+| [`CAS_Curator_v2.0.1_Setup.exe.sha256`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/CAS_Curator_v2.0.1_Setup.exe.sha256) | Installer checksum used by the automatic updater |
+| [`RELEASE_SHA256_v2.0.1.txt`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/RELEASE_SHA256_v2.0.1.txt) | Release file integrity checksums |
 
-The named v2.0.0 assets become publicly available when the release is published.
+## What's new in v2.0.1
 
-## What's new
+- Faster package scanning using parallel processing that adjusts automatically to available system resources.
+- Improved Bulk Review scanning.
+- Simplified Automatic CC Organisation, including custom destination folders and full destination paths in previews.
+- Improved file recovery directly from the organisation window.
+- Improved conversion of older Excel Libraries and detection and regeneration of missing thumbnails.
+- Clearer Profile terminology, improved layouts and readability, and a refined installer.
+- Bug fixes, stability improvements and updated built-in instructions.
+
+## Main features introduced in v2.0
 
 - **SQLite Library database:** replaces the previous Excel-based Master Database (MDB) with a SQLite `.db` Library, improving scanning performance and Library management, particularly for large CC collections.
 - **Package merging:** build merged packages with conflict checks and merge history, retaining original source packages.
@@ -38,9 +47,13 @@ The named v2.0.0 assets become publicly available when the release is published.
 
 See the built-in Guide for detailed instructions.
 
+## Updating from v2.0.0
+
+Check for updates within CAS Curator or download the latest Windows installer manually. Install into your existing v2.0.0 installation folder to upgrade. Back up your Libraries and important files before updating.
+
 ## Upgrading from v1.x
 
-Back up your existing Libraries, CC files and themes first. Install v2.0.0 into a **separate folder** rather than over your v1.x installation.
+Back up your existing Libraries, CC files and themes first. Install v2.0.1 into a **separate folder** rather than over your v1.x installation.
 
 To convert an older Excel (`.xlsx`) Master Database, choose **File → Open Library…**, select the workbook and accept **Convert to SQLite…** when offered. Choose a destination for the new database and verify the converted records. The original workbook is preserved. Keep it and your backups.
 
@@ -50,7 +63,7 @@ Scanning and saving Library information do not move CC. Organisation and Profile
 
 ## Source code and previous versions
 
-The full matching v2.0.0 application and installer source is provided in the named **CAS_Curator_v2.0.0_SOURCE.zip** release asset, including build instructions. GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain this repository's landing-page files, not the complete application source. The named source archive also includes the reference data needed for the build.
+The full matching v2.0.1 application and installer source is provided in the named **CAS_Curator_v2.0.1_SOURCE.zip** release asset, including build instructions. GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain this repository's landing-page files, not the complete application source. The named source archive also includes the reference data needed for the build.
 
 The previous source trees remain available on the [legacy-v1.1.0](https://github.com/Taemaly/CAS-Curator/tree/legacy-v1.1.0) and [legacy-v1.0.1](https://github.com/Taemaly/CAS-Curator/tree/legacy-v1.0.1) branches. Earlier commits and versioned release notes are preserved.
 
