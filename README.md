@@ -1,29 +1,30 @@
-# CAS Curator v2.0.1
+# CAS Curator v2.1.0
 
 A faster, more comprehensive and intuitive custom content management tool for **The Sims 3**, designed to make everyday CC management easier, especially for large collections.
 
 ## Download
 
-**Latest stable release: [v2.0.1](https://github.com/Taemaly/CAS-Curator/releases/tag/v2.0.1).** Visit the [official GitHub releases](https://github.com/Taemaly/CAS-Curator/releases) for downloads and release notes.
+**Latest stable release: [v2.1.0](https://github.com/Taemaly/CAS-Curator/releases/tag/v2.1.0).** Visit the [official GitHub releases](https://github.com/Taemaly/CAS-Curator/releases) for downloads and release notes.
 
 | File | Purpose |
 | --- | --- |
-| [`CAS_Curator_v2.0.1_Setup.exe`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/CAS_Curator_v2.0.1_Setup.exe) | Recommended Windows 64-bit installer |
-| [`CAS_Curator_v2.0.1_APP.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/CAS_Curator_v2.0.1_APP.zip) | Portable Windows application; extract the entire folder before running |
-| [`CAS_Curator_v2.0.1_SOURCE.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/CAS_Curator_v2.0.1_SOURCE.zip) | Complete matching application and installer source and build files |
-| [`CAS_Curator_v2.0.1_THIRD_PARTY_SOURCE.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/CAS_Curator_v2.0.1_THIRD_PARTY_SOURCE.zip) | Corresponding third-party source files |
-| [`CAS_Curator_v2.0.1_Setup.exe.sha256`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/CAS_Curator_v2.0.1_Setup.exe.sha256) | Installer checksum used by the automatic updater |
-| [`RELEASE_SHA256_v2.0.1.txt`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.0.1/RELEASE_SHA256_v2.0.1.txt) | Release file integrity checksums |
+| [`CAS_Curator_v2.1.0_Setup.exe`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/CAS_Curator_v2.1.0_Setup.exe) | Recommended Windows 64-bit installer |
+| [`CAS_Curator_v2.1.0_APP.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/CAS_Curator_v2.1.0_APP.zip) | Portable Windows application; extract the entire folder before running |
+| [`CAS_Curator_v2.1.0_SOURCE.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/CAS_Curator_v2.1.0_SOURCE.zip) | Complete matching application and installer source and build files |
+| [`CAS_Curator_v2.1.0_THIRD_PARTY_SOURCE.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/CAS_Curator_v2.1.0_THIRD_PARTY_SOURCE.zip) | Corresponding third-party source files |
+| [`CAS_Curator_v2.1.0_Setup.exe.sha256`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/CAS_Curator_v2.1.0_Setup.exe.sha256) | Installer checksum used by the automatic updater |
+| [`RELEASE_SHA256_v2.1.0.txt`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/RELEASE_SHA256_v2.1.0.txt) | Release file integrity checksums |
 
-## What's new in v2.0.1
+## What's new in v2.1.0
 
-- Faster package scanning using parallel processing that adjusts automatically to available system resources.
-- Improved Bulk Review scanning.
-- Simplified Automatic CC Organisation, including custom destination folders and full destination paths in previews.
-- Improved file recovery directly from the organisation window.
-- Improved conversion of older Excel Libraries and detection and regeneration of missing thumbnails.
-- Clearer Profile terminology, improved layouts and readability, and a refined installer.
-- Bug fixes, stability improvements and updated built-in instructions.
+- New Organisation Queue for managing CC organisation tasks.
+- Improved Automatic CC Organisation and destination previews.
+- Improved Profile File Placement and file recovery.
+- Expanded Shift + Hover help throughout the application.
+- Redesigned Getting Started instructions.
+- Improved table highlighting and selection visibility.
+- Better theme compatibility and automatic text contrast.
+- Numerous layout improvements, bug fixes and usability refinements.
 
 ## Main features introduced in v2.0
 
@@ -47,15 +48,19 @@ A faster, more comprehensive and intuitive custom content management tool for **
 
 See the built-in Guide for detailed instructions.
 
-## Updating from v2.0.0
+## Updating from v2.0.x
 
-Check for updates within CAS Curator or download the latest Windows installer manually. Install into your existing v2.0.0 installation folder to upgrade. Back up your Libraries and important files before updating.
+Check for updates within CAS Curator or download the latest Windows installer manually. Setup automatically suggests your existing installation location. Install into that folder to upgrade. Back up your Libraries, custom themes and important files before updating.
 
 ## Upgrading from v1.x
 
-Back up your existing Libraries, CC files and themes first. Install v2.0.1 into a **separate folder** rather than over your v1.x installation.
+Back up your existing Libraries, CC files and themes first. Install v2.1.0 into a **separate folder** rather than over your v1.x installation. If Setup detects an earlier registered installation and prevents installation into a different folder, back up your data and uninstall that earlier version first.
 
 To convert an older Excel (`.xlsx`) Master Database, choose **File → Open Library…**, select the workbook and accept **Convert to SQLite…** when offered. Choose a destination for the new database and verify the converted records. The original workbook is preserved. Keep it and your backups.
+
+## Windows security
+
+CAS Curator is currently unsigned, so Windows may display an unknown-publisher warning. Download only from official release locations. SHA-256 checksums are provided to verify download integrity.
 
 ## File safety
 
@@ -63,14 +68,14 @@ Scanning and saving Library information do not move CC. Organisation and Profile
 
 ## Source code and previous versions
 
-The full matching v2.0.1 application and installer source is provided in the named **CAS_Curator_v2.0.1_SOURCE.zip** release asset, including build instructions. GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain this repository's landing-page files, not the complete application source. The named source archive also includes the reference data needed for the build.
+The full matching v2.1.0 application and installer source is provided in the named **CAS_Curator_v2.1.0_SOURCE.zip** release asset, including build instructions. GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain this repository's landing-page files, not the complete application source. The named source archive also includes the reference data needed for the build.
 
 The previous source trees remain available on the [legacy-v1.1.0](https://github.com/Taemaly/CAS-Curator/tree/legacy-v1.1.0) and [legacy-v1.0.1](https://github.com/Taemaly/CAS-Curator/tree/legacy-v1.0.1) branches. Earlier commits and versioned release notes are preserved.
 
 ## Special thanks
 
 - **S3PI / s3pe developers** — for the package-handling libraries and tools.
-- **CC Magic** — for inspiring some of CAS Curator's custom content organisation and management features.
+- **Inspiration:** Tools such as CC Magic helped inspire CAS Curator's approach to custom content management. CC Magic is not required to use CAS Curator.
 - **The Sims 3 modding community** — for its continued creativity, knowledge and support.
 
 ## Licence
