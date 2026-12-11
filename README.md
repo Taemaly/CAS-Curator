@@ -1,39 +1,43 @@
-# CAS Curator v2.1.0
+# CAS Curator v2.1.1
 
 A faster, more comprehensive and intuitive custom content management tool for **The Sims 3**, designed to make everyday CC management easier, especially for large collections.
 
 ## Download
 
-**Latest stable release: [v2.1.0](https://github.com/Taemaly/CAS-Curator/releases/tag/v2.1.0).** Visit the [official GitHub releases](https://github.com/Taemaly/CAS-Curator/releases) for downloads and release notes.
+**Latest stable release: [v2.1.1](https://github.com/Taemaly/CAS-Curator/releases/tag/v2.1.1).** Visit the [official GitHub releases](https://github.com/Taemaly/CAS-Curator/releases) for downloads and release notes.
 
 | File | Purpose |
 | --- | --- |
-| [`CAS_Curator_v2.1.0_Setup.exe`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/CAS_Curator_v2.1.0_Setup.exe) | Recommended Windows 64-bit installer |
-| [`CAS_Curator_v2.1.0_APP.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/CAS_Curator_v2.1.0_APP.zip) | Portable Windows application; extract the entire folder before running |
-| [`CAS_Curator_v2.1.0_SOURCE.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/CAS_Curator_v2.1.0_SOURCE.zip) | Complete matching application and installer source and build files |
-| [`CAS_Curator_v2.1.0_THIRD_PARTY_SOURCE.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/CAS_Curator_v2.1.0_THIRD_PARTY_SOURCE.zip) | Corresponding third-party source files |
-| [`CAS_Curator_v2.1.0_Setup.exe.sha256`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/CAS_Curator_v2.1.0_Setup.exe.sha256) | Installer checksum used by the automatic updater |
-| [`RELEASE_SHA256_v2.1.0.txt`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.0/RELEASE_SHA256_v2.1.0.txt) | Release file integrity checksums |
+| [`CAS_Curator_v2.1.1_Setup.exe`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.1/CAS_Curator_v2.1.1_Setup.exe) | Recommended Windows 64-bit installer |
+| [`CAS_Curator_v2.1.1_APP.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.1/CAS_Curator_v2.1.1_APP.zip) | Portable Windows application; extract the entire folder before running |
+| [`CAS_Curator_v2.1.1_SOURCE.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.1/CAS_Curator_v2.1.1_SOURCE.zip) | Complete matching application and installer source and build files |
+| [`CAS_Curator_v2.1.1_THIRD_PARTY_SOURCE.zip`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.1/CAS_Curator_v2.1.1_THIRD_PARTY_SOURCE.zip) | Corresponding third-party source files |
+| [`CAS_Curator_v2.1.1_Setup.exe.sha256`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.1/CAS_Curator_v2.1.1_Setup.exe.sha256) | Installer checksum used by the automatic updater |
+| [`RELEASE_SHA256_v2.1.1.txt`](https://github.com/Taemaly/CAS-Curator/releases/download/v2.1.1/RELEASE_SHA256_v2.1.1.txt) | Release file integrity checksums |
 
-## What's new in v2.1.0
+## What's new in v2.1.1
 
-- New Organisation Queue for managing CC organisation tasks.
-- Improved Automatic CC Organisation and destination previews.
-- Improved Profile File Placement and file recovery.
-- Expanded Shift + Hover help throughout the application.
-- Redesigned Getting Started instructions.
-- Improved table highlighting and selection visibility.
-- Better theme compatibility and automatic text contrast.
-- Numerous layout improvements, bug fixes and usability refinements.
+- Improved organisation and recovery of original ZIP and Sims3Pack files, including tracking archives alongside extracted packages.
+- Simplified the main interface by moving specialist tools into Advanced mode.
+- Improved Merge Builder and Merge Queue reliability.
+- More convenient filtering and saved filter options.
+- Improved full-row selection, hover highlighting, and readability.
+- Refined dark and custom themes, icons, dropdowns, package details and editing controls.
+- Improved installer cleanup and reinstallation into the same folder.
 
-## Main features introduced in v2.0
+Application build: **v2.1.1.9**.
+
+## Main features
 
 - **SQLite Library database:** replaces the previous Excel-based Master Database (MDB) with a SQLite `.db` Library, improving scanning performance and Library management, particularly for large CC collections.
 - **Package merging:** build merged packages with conflict checks and merge history, retaining original source packages.
 - **Automatic CC organisation:** sort by CC type or design a custom folder structure; preview destinations and review held files before moving anything.
 - **Profiles and placement:** manage which files belong in the game or storage, review planned placements, and apply changes separately.
 - **Merge management:** identify merged outputs and their original source packages in the Library.
-- **Improved Library and scanner:** clearer package details, filtering, selection, editing and scan progress.
+- **Library and scanner:** searchable Table and Gallery views, extracted thumbnails, configurable columns, pinned packages, editable tags and creator information, supported CAS classifications, and advisory Health Status and Performance Risk information.
+- **Archive tools:** extract supported ZIP and Sims3Pack content while retaining originals; track original archives and review supported file movements.
+- **Creator and Converter suggestions:** previously confirmed names can be suggested from matching filenames, subject to your approval. CAS classifications are based on supported package data rather than filenames.
+- **Advanced mode:** technical identifier lookup, detailed resource information and merging tools.
 - **Theme Colour Studio:** customise existing themes or start with a blank canvas.
 - **More intuitive interface:** redesigned layouts, clearer controls, simplified navigation and improved theme consistency.
 - **Built-in Guide:** searchable instructions for setup, scanning, organisation, Profiles, merging and recovery.
@@ -48,13 +52,15 @@ A faster, more comprehensive and intuitive custom content management tool for **
 
 See the built-in Guide for detailed instructions.
 
-## Updating from v2.0.x
+## Updating from v2.x
 
-Check for updates within CAS Curator or download the latest Windows installer manually. Setup automatically suggests your existing installation location. Install into that folder to upgrade. Back up your Libraries, custom themes and important files before updating.
+Back up your Libraries, custom themes and important files, and close CAS Curator before updating. Download the latest Windows installer from the official release. Setup suggests the registered installation location. Clean installation, same-version reinstallation and uninstall/reinstall into the same folder have been tested with v2.1.1. Direct upgrades from older versions with this installer have not yet been verified.
+
+Folders left behind by older uninstallers may not be recognised by Setup. If this happens, preserve your personal files and choose a new installation folder after uninstalling the earlier version.
 
 ## Upgrading from v1.x
 
-Back up your existing Libraries, CC files and themes first. Install v2.1.0 into a **separate folder** rather than over your v1.x installation. If Setup detects an earlier registered installation and prevents installation into a different folder, back up your data and uninstall that earlier version first.
+Back up your existing Libraries, CC files and themes first. Install v2.1.1 into a **separate folder** rather than over your v1.x installation. If Setup detects an earlier registered installation and prevents installation into a different folder, back up your data and uninstall that earlier version first.
 
 To convert an older Excel (`.xlsx`) Master Database, choose **File → Open Library…**, select the workbook and accept **Convert to SQLite…** when offered. Choose a destination for the new database and verify the converted records. The original workbook is preserved. Keep it and your backups.
 
@@ -68,7 +74,7 @@ Scanning and saving Library information do not move CC. Organisation and Profile
 
 ## Source code and previous versions
 
-The full matching v2.1.0 application and installer source is provided in the named **CAS_Curator_v2.1.0_SOURCE.zip** release asset, including build instructions. GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain this repository's landing-page files, not the complete application source. The named source archive also includes the reference data needed for the build.
+The full matching v2.1.1 application and installer source is provided in the named **CAS_Curator_v2.1.1_SOURCE.zip** release asset, including build instructions. GitHub's automatically generated **Source code (zip)** and **Source code (tar.gz)** archives contain this repository's landing-page files, not the complete application source. The named source archive also includes the reference data needed for the build. The separate third-party source archive contains the corresponding bundled third-party sources and licences.
 
 The previous source trees remain available on the [legacy-v1.1.0](https://github.com/Taemaly/CAS-Curator/tree/legacy-v1.1.0) and [legacy-v1.0.1](https://github.com/Taemaly/CAS-Curator/tree/legacy-v1.0.1) branches. Earlier commits and versioned release notes are preserved.
 
@@ -76,7 +82,13 @@ The previous source trees remain available on the [legacy-v1.1.0](https://github
 
 - **S3PI / s3pe developers** — for the package-handling libraries and tools.
 - **Inspiration:** Tools such as CC Magic helped inspire CAS Curator's approach to custom content management. CC Magic is not required to use CAS Curator.
+- **PySide6 / Qt** — for the interface framework.
+- **Simlicious** — for the custom content featured in application screenshots.
 - **The Sims 3 modding community** — for its continued creativity, knowledge and support.
+
+## Development disclosure
+
+Generative AI was used during development and in preparing some promotional material. The application was tested using real Sims 3 package files. Application screenshots show the actual released program.
 
 ## Licence
 
