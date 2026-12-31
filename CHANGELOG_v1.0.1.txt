@@ -111,5 +111,5 @@ Compatibility and safety notes
 - The frozen scanner core is unchanged in v1.0.1.
 - Existing scanner/routing classifications remain conservative; new Experimental metadata never changes routing automatically.
 - Managed locations and Profile Layouts are explicit actions only. Selecting or filtering a Profile never moves files.
-- ZIP is the supported archive preview/extract format. RAR and 7Z are not supported.
+-ZIP archives can be previewed and extracted. RAR and 7Z archives are not supported.
 - Copying packages to the configured CC Magic Import folder is copy-only and remains separate from the master package's File Location.
